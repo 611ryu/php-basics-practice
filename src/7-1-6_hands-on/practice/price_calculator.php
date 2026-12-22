@@ -24,6 +24,10 @@ echo "数量: " . $quantity . "個<br>";
 echo "小計: " . number_format($subtotal) . "円<br>";
 echo "消費税(" . ($tax_rate * 100) . "%): " . number_format($tax_amount) . "円<br>";
 echo "<strong>合計金額: " . number_format($total) . "円</strong>";
+
+for ($i = 0; $i < 10; $i++) {
+    echo $i . "回目のこんにちは！<br>";
+}
 ?>
 </body>
 </html>
