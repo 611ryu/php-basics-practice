@@ -36,9 +36,10 @@ echo "スタート！";
 
 $fruits = ["りんご", "バナナ", "みかん"];
 
-freach ($fruits as $fruits) {
+foreach ($fruits as $fruit) {
    echo $fruit ."はおいしい！<br>";
 }
+
 ?>
 </body>
 </html>
