@@ -28,6 +28,11 @@ echo "<strong>合計金額: " . number_format($total) . "円</strong>";
 for ($i = 0; $i < 10; $i++) {
     echo $i . "回目のこんにちは！<br>";
 }
+
+for ($i = 10; $i >= 1; $i--) {
+    echo $i . "...<br>";
+}
+echo "スタート！";
 ?>
 </body>
 </html>
