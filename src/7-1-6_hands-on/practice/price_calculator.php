@@ -33,6 +33,12 @@ for ($i = 10; $i >= 1; $i--) {
     echo $i . "...<br>";
 }
 echo "スタート！";
+
+$fruits = ["りんご", "バナナ", "みかん"];
+
+freach ($fruits as $fruits) {
+   echo $fruit ."はおいしい！<br>";
+}
 ?>
 </body>
 </html>
