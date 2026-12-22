@@ -39,7 +39,16 @@ $fruits = ["りんご", "バナナ", "みかん"];
 foreach ($fruits as $fruit) {
    echo $fruit ."はおいしい！<br>";
 }
+$scores = [
+    "国語" => 80,
+    "数学" => 95,
+    "英語" => 72,
+];
 
+forreach ($scores as $subject => $score) {
+    echo $subject . "の点数は、" . $score ."点です。 <br>";
+
+}
 ?>
 </body>
 </html>
