@@ -63,6 +63,86 @@ for ($i = 1; $i <= 10; $i++) {
     }
     echo $i . "<br>";
 }
+
+$fruits = ['りんご', 'バナナ', 'みかん'];
+echo $fruits[0]; //"りんご"(インデックスは０ぁら始まる)
+
+$user = ['name' => '山田', 'age' => 30];
+echo $user['name'];
+
+$fruits = ['りんご', 'バナナ'];
+$fruits[] = 'みかん';
+$fruits[] = 'ぶどう';
+print_r($fruits);
+
+$user = [
+    'name' = '山田 太郎'
+];
+$user['age'] = 30;
+$user['email'] = 'yamada@example.com';
+print_r($user);
+
+$fruits = ['りんご', 'バナナ', 'みかん'];
+$fruits[1] = 'ぶどう';
+print_r($fruits);
+
+$user = ['name' => '山田', 'age' => 30];
+$user['age'] = 31;
+echo $user['age'];
+
+$fruits = ['バナナ', 'バナナ', 'みかん'];
+unset($fruits[1]);
+$fruits = array_values($fruits);
+print_r($fruits);
+
+$user = ['name' => '山田', 'age' => 30];
+print_r($user);
+var_dump($user);
+
+$fruits =['りんご', 'バナナ', 'みかん'];
+if(in_array('バナナ', $fruits)) {
+    echo 'バナナがあります！';
+}
+
+$fruits = ['りんご', 'バナナ'];
+array_push($fruits, 'みかん', 'ぶどう');
+print_r($fruits);
+
+$fruits1 = ['りんご', 'バナナ'];
+$fruits2 = ['みかん', 'ぶどう'];
+$all_fruits = array_merge($fruits1, $fruits2);
+print_r($all_fruits);
+
+$user = ['name' =>'山田', 'age' => 30];
+if (array_key_exists('email', $user)) {
+    echo 'メールアドレスがあります';
+} else {
+    echo 'メールアドレスがありません';
+}
+
+$users = [
+    ['name' => '山田', 'age' => 30],
+    ['name' => '佐藤', 'age' => 25],
+    ['name' => '鈴木', 'age' => 35],
+];
+
+foreach ($users as $user) {
+    echo '名前: ' . $user['name'] . '、年齢: ' . $user['age'] . '歳<br>';
+}
+
+foreach ($users as $user) {
+    echo '名前: ' . $user['name'] . '、年齢: ' . $user['age'] . '歳<br>';
+}
+
+$scores = [
+    '国語' => 80,
+    '数学' => 95,
+    '英語' => 72,
+];
+
+foreach ($scores as $subject => $score) {
+    echo $subject . ' : ' . $score . '点<br>';
+}
 ?>
 </body>
 </html>
