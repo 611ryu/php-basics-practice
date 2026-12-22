@@ -49,6 +49,20 @@ forreach ($scores as $subject => $score) {
     echo $subject . "の点数は、" . $score ."点です。 <br>";
 
 }
+
+for ($i = 1; $i <= 10; $i++) {
+    if ($i === 5) {
+        break;
+    }
+    echo $i . "<br>";
+}
+
+for ($i = 1; $i <= 10; $i++) {
+    if ($i % 2 === 0) {
+        continue;
+    }
+    echo $i . "<br>";
+}
 ?>
 </body>
 </html>
